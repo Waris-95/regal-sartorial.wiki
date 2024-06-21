@@ -1,13 +1,16 @@
-### [🚀 Features List](https://github.com/Waris-95/Regal-Sartorials/wiki/📕Features-list)
+### [🚀 Features List](https://github.com/Waris-95/regal-sartorial/wiki/📕Features-list)
 Discover the comprehensive list of features required for our stellar minimum viable product.
 
-### [💡 Database Schema](https://github.com/Waris-95/Regal-Sartorials/wiki/📜Schema)
+### [💡 Database Schema](https://github.com/Waris-95/regal-sartorial/wiki/📜Schema)
 Unveil the intricate schema of our powerful PostgreSQL database, the backbone of Regal Sartorial's operations.
 
-### [📚 User Stories](https://github.com/Waris-95/Regal-Sartorials/wiki/🤵%E2%80%8D♂%EF%B8%8FUser-Stories)
+### [📚 User Stories](https://github.com/Waris-95/regal-sartorial/wiki/🤵%E2%80%8D♂%EF%B8%8FUser-Stories)
 Immerse yourself in captivating user stories, meticulously detailing each feature's journey, accompanied by their exacting acceptance criteria.
 
-### [🔗 API Routes](https://github.com/Waris-95/Regal-Sartorials/wiki/🗂%EF%B8%8FAPI-Docs)
+### [🔗 API Routes](https://github.com/Waris-95/regal-sartorial/wiki/🗂%EF%B8%8FAPI-Docs)
+Embark on a journey through our meticulously designed API routes, serving JSON data and facilitating seamless interaction between the frontend and backend.
+
+### [🤵‍♂️ User Stories](https://github.com/Waris-95/regal-sartorial/wiki/🤵%E2%80%8D♂%EF%B8%8FUser-Stories)
 Embark on a journey through our meticulously designed API routes, serving JSON data and facilitating seamless interaction between the frontend and backend.
 
 ---
